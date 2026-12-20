@@ -185,10 +185,6 @@ Run all of them in one go:
 ./build/SmartCityDeliverySystem < ../tests/all_tests.txt
 ```
 
-## Team
-
-Add group member names and IDs here.
-
 ## License
 
 Developed as coursework for SCS315. See the assignment brief for details.
